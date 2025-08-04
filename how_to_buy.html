@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PEPE ORSINI - The Grey Pope</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .neon-btn {
+            box-shadow: 0 0 15px #ffffff44;
+        }
+
+        .glow-hover:hover {
+            box-shadow: 0 0 25px #bbf7d0;
+        }
+    </style>
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+            /* Adjust if you have a fixed header */
+        }
+    </style>
+
+    <style>
+        /* Scrollbar base styling */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        /* Track background */
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+            /* dark background */
+        }
+
+        /* Thumb (scroll handle) styling */
+        ::-webkit-scrollbar-thumb {
+            background-color: #a3e635;
+            /* Tailwind lime-400 */
+            border-radius: 9999px;
+            border: 2px solid #0a0a0a;
+            /* space around thumb */
+        }
+
+        /* Thumb hover effect */
+        ::-webkit-scrollbar-thumb:hover {
+            background-color: #bef264;
+            /* slightly lighter lime */
+        }
+
+        /* Firefox support */
+        * {
+            scrollbar-color: #a3e635 #0a0a0a;
+            scrollbar-width: thin;
+        }
+    </style>
+
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="about.png">
+
+</head>
+
+<body class="bg-black text-white font-sans">
+
+
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-black/50 backdrop-blur-sm shadow-md transition-all duration-300">
+        <div class="w-full px-4 py-2 flex flex-wrap lg:flex-nowrap items-center justify-between gap-y-2">
+
+            <!-- Logo Section -->
+            <a href="index.html" class="flex items-center justify-start flex-shrink-0 space-x-3">
+                <img src="logo.png" alt="PEPE ORSINI Logo" class="logo-img h-10 w-auto" />
+                <h1 class="text-lg font-extrabold select-none">PEPE ORSINI</h1>
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" aria-label="Toggle Menu"
+                class="min-[800px]:hidden ml-auto flex flex-col justify-center items-center w-10 h-10 space-y-1.5 focus:outline-none">
+                <span class="block w-7 h-0.5 bg-lime-400 rounded"></span>
+                <span class="block w-7 h-0.5 bg-lime-400 rounded"></span>
+                <span class="block w-7 h-0.5 bg-lime-400 rounded"></span>
+            </button>
+
+            <!-- Main Navigation for Desktop -->
+            <nav
+                class="hidden min-[800px]:flex flex-wrap gap-3 text-base font-semibold text-lime-400 text-center lg:ml-[-10rem]">
+
+                <a href="index.html"
+                    class="bg-[#111111] neon-btn rounded-full text-lime-400 font-semibold hover:bg-lime-400 hover:text-black transition glow-hover px-4 py-2 whitespace-nowrap">HOME</a>
+                <!-- <a href="#" class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">LORE</a> -->
+                <a href="#"
+                    class="bg-[#111111] neon-btn rounded-full text-lime-400 font-semibold hover:bg-lime-400 hover:text-black transition glow-hover px-4 py-2 whitespace-nowrap">CHART</a>
+                <a href="#steps"
+                    class="bg-[#111111] neon-btn rounded-full text-lime-400 font-semibold hover:bg-lime-400 hover:text-black transition glow-hover px-4 py-2 whitespace-nowrap">STEPS</a>
+                <a href="#phantom"
+                    class="bg-[#111111] neon-btn rounded-full text-lime-400 font-semibold hover:bg-lime-400 hover:text-black transition glow-hover px-4 py-2 whitespace-nowrap">PHANTOM</a>
+                <a href="giveaway.html"
+                    class="bg-[#111111] neon-btn rounded-full text-lime-400 font-semibold hover:bg-lime-400 hover:text-black transition glow-hover px-4 py-2 whitespace-nowrap">GIVEAWAY</a>
+            </nav>
+
+            <!-- Social Icons for Desktop -->
+            <div class="hidden md:flex space-x-3 items-center justify-end">
+                <!-- Twitter -->
+                <a href="https://x.com/pepe0x_coin?s=21" target="_blank"
+                    class="group p-2 bg-transparent transition duration-300 ease-in-out">
+                    <img src="https://img.icons8.com/?size=100&id=jlpBF1fJe9fs&format=png&color=A3E635" alt="Twitter"
+                        class="h-6 w-6 transition duration-300 group-hover:invert group-hover:brightness-0" />
+                </a>
+
+                <!-- Telegram -->
+                <a href="https://t.me/+Qb_G-nojEA45NGM8" target="_blank"
+                    class="group p-2 bg-transparent transition duration-300 ease-in-out">
+                    <img src="https://img.icons8.com/?size=100&id=1yuVUgeXnMh3&format=png&color=A3E635" alt="Telegram"
+                        class="h-6 w-6 transition duration-300 group-hover:invert group-hover:brightness-0" />
+                </a>
+
+                <!-- Medium -->
+                <a href="https://medium.com/@pepe0x_official" target="_blank"
+                    class="group p-2 bg-transparent transition duration-300 ease-in-out">
+                    <img src="https://img.icons8.com/?size=100&id=sSucvuVO2SSZ&format=png&color=A3E635" alt="Medium"
+                        class="h-6 w-6 transition duration-300 group-hover:invert group-hover:brightness-0" />
+                </a>
+            </div>
+        </div>
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu-dropdown"
+            class="lg:hidden max-h-0 overflow-hidden opacity-0 transition-all duration-[1200ms] ease-in-out bg-[#111111] border-t border-gray-800 px-4 py-0 space-y-6">
+
+            <nav class="flex flex-col space-y-3 font-semibold text-lime-400">
+                <a href="index.html"
+                    class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">HOME</a>
+                <!-- <a href="#" class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">LORE</a> -->
+                <a href="#" class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">CHART</a>
+                <a href="#steps" class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">STEPS</a>
+                <a href="#phantom"
+                    class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">PHANTOM</a>
+                <a href="giveaway.html"
+                    class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">GIVEAWAY</a>
+            </nav>
+
+            <!-- Mobile Social Icons -->
+
+            <div class="flex space-x-4 pt-4">
+                <a href="https://x.com/pepe0x_coin?s=21" target="_blank"
+                    class="group p-2 bg-transparent transition duration-300 ease-in-out">
+                    <img src="https://img.icons8.com/?size=100&id=jlpBF1fJe9fs&format=png&color=A3E635" alt="Twitter"
+                        class="h-5 w-5 transition duration-300 group-hover:invert group-hover:brightness-0" />
+                </a>
+                <a href="https://t.me/+Qb_G-nojEA45NGM8" target="_blank"
+                    class="group p-2 bg-transparent transition duration-300 ease-in-out">
+                    <img src="https://img.icons8.com/?size=100&id=1yuVUgeXnMh3&format=png&color=A3E635" alt="Telegram"
+                        class="h-5 w-5 transition duration-300 group-hover:invert group-hover:brightness-0" />
+                </a>
+                <a href="https://medium.com/@pepe0x_official" target="_blank"
+                    class="group p-2 bg-transparent transition duration-300 ease-in-out">
+                    <img src="https://img.icons8.com/?size=100&id=sSucvuVO2SSZ&format=png&color=A3E635" alt="Medium"
+                        class="h-5 w-5 transition duration-300 group-hover:invert group-hover:brightness-0" />
+                </a>
+            </div>
+        </div>
+
+    </header>
+
+    <style>
+        @media (min-width: 800px) {
+            header .logo-img {
+                height: 2.1rem !important;
+            }
+
+            header h1 {
+                font-size: 1.2rem !important;
+            }
+
+            header nav a {
+                padding: 0.3rem 0.2rem !important;
+                font-size: 0.95rem !important;
+            }
+
+            header .social-icon img {
+                height: 1.1rem !important;
+                width: 1.1rem !important;
+            }
+
+            header .social-icon {
+                padding: 0.3rem !important;
+            }
+        }
+    </style>
+
+    <style>
+        @media (min-width: 1250px) {
+            header .logo-img {
+                height: 2.9rem !important;
+                /* Slightly larger logo */
+            }
+
+            header h1 {
+                font-size: 1.4rem !important;
+                /* Bigger logo text */
+            }
+
+            header nav a {
+                font-size: 1.35rem !important;
+                /* Bigger nav button text */
+                padding: 0.7rem 0.3rem !important;
+                /* More padding */
+            }
+
+            header .social-icon img {
+                height: 1.28rem !important;
+                /* Bigger icons */
+                width: 1.28rem !important;
+            }
+
+            header .social-icon {
+                padding: 0.6rem !important;
+                /* Slightly larger icon padding */
+            }
+        }
+    </style>
+
+    <style>
+        /* Smaller fixed heading font between 800px and 1023px */
+        @media (min-width: 800px) and (max-width: 1023px) {
+            h2.responsive-heading {
+                font-size: 2.25rem;
+                /* ~36px */
+                line-height: 1.1;
+            }
+
+            p.responsive-text {
+                font-size: 1rem;
+                /* 16px */
+                line-height: 1.5;
+            }
+        }
+
+        /* For 1024px and above, use viewport widths for smooth scaling */
+        @media (min-width: 1024px) {
+            h2.responsive-heading {
+                font-size: clamp(3rem, 4vw, 4rem);
+                /* scales between 48px to 64px */
+                line-height: 1.1;
+            }
+
+            p.responsive-text {
+                font-size: clamp(1.125rem, 1.8vw, 1.5rem);
+                /* 18px to 24px */
+                line-height: 1.6;
+            }
+        }
+    </style>
+
+    <style>
+        /* Small devices buttons (under 640px) - original design */
+        @media (max-width: 639px) {
+            .btn-responsive {
+                font-size: 3.2vw;
+                padding: 0.5rem 1rem;
+            }
+        }
+
+        /* Medium devices (640px to 1023px) - keep same as small for consistency */
+        @media (min-width: 640px) and (max-width: 1023px) {
+            .btn-responsive {
+                font-size: 0.875rem;
+                /* 14px */
+                padding: 0.5rem 1rem;
+            }
+        }
+
+        /* Large devices 1024px and above - new responsive scaling */
+        @media (min-width: 1024px) {
+            .btn-responsive {
+                font-size: clamp(1rem, 1.5vw, 1.125rem);
+                /* 16px to 18px */
+                padding: clamp(0.5rem, 1vw, 0.75rem) clamp(1rem, 2vw, 1.5rem);
+            }
+        }
+    </style>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const dropdown = document.getElementById('mobile-menu-dropdown');
+
+        let isOpen = false;
+
+        btn.addEventListener('click', () => {
+            isOpen = !isOpen;
+
+            if (isOpen) {
+                dropdown.classList.remove('max-h-0', 'opacity-0', 'py-0');
+                dropdown.classList.add('max-h-[500px]', 'opacity-100', 'py-4');
+            } else {
+                dropdown.classList.remove('max-h-[500px]', 'opacity-100', 'py-4');
+                dropdown.classList.add('max-h-0', 'opacity-0', 'py-0');
+            }
+        });
+    </script>
+
+
+    <!-- Hero Section: Enhanced and Professional -->
+    <section
+        class="relative min-h-[50vh] flex items-center justify-center text-center px-4 xs:px-6 sm:px-10 md:px-16 overflow-hidden pt-24">
+
+        <!-- Background Image Layer -->
+        <div class="absolute inset-0 -z-10">
+            <img src="tokenomics.png" alt="Background" class="w-full h-full object-cover blur-sm brightness-[0.5]" />
+            <div class="absolute inset-0 bg-black/40"></div> <!-- Optional extra overlay for better contrast -->
+        </div>
+
+        <!-- Content Container -->
+        <div class="group relative z-10 bg-black/50 backdrop-blur-md px-4 xs:px-6 sm:px-10 py-8 xs:py-10 sm:py-12 rounded-2xl max-w-4xl w-full mx-auto
+           transition-all duration-500 hover:shadow-[0_0_40px_15px_rgba(163,230,53,0.7)] 
+           hover:scale-[1.02] hover:-translate-y-1 shadow-xl shadow-black/60">
+
+            <h2 class="text-[1.3rem] xs:text-[1.5rem] sm:text-4xl md:text-[3rem] lg:text-[3.5rem] font-extrabold leading-tight tracking-tight text-lime-400 drop-shadow-[0_0_12px_rgba(163,230,53,0.8)] select-none"
+                data-aos="fade-left" data-aos-delay="300">
+                How to Buy $PEPE0X
+            </h2>
+
+            <p class="text-sm xs:text-base sm:text-xl md:text-2xl lg:text-3xl text-white mt-4 xs:mt-5 leading-relaxed"
+                data-aos="fade-left" data-aos-delay="450">Follow these simple steps to get started with $PEPE0X using
+                your
+                <strong class="text-lime-400">credit or debit card</strong>
+
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- HOW TO ENTER -->
+    <section class="relative bg-[#0e0e0e] py-16 px-4 sm:px-6 overflow-hidden" data-aos="fade-up"
+        data-aos-duration="1200">
+        <!-- Background Image with Blur -->
+        <div class="absolute inset-0 z-0">
+            <img src="about.png" alt="Background" class="w-full h-full object-cover opacity-80 blur-md" />
+            <div class="absolute inset-0 bg-gradient-to-b from-black/85 via-black/70 to-black/85"></div>
+        </div>
+
+        <!-- Foreground Content -->
+        <div
+            class="relative z-10 max-w-3xl mx-auto bg-black/30 backdrop-blur-md rounded-2xl px-6 py-10 shadow-xl hover:shadow-[0_0_50px_20px_rgba(163,230,53,0.7)] transition-all duration-500 group">
+
+            <!-- Section Title -->
+            <h2 class="text-center text-lime-400 text-2xl sm:text-3xl font-extrabold mb-6 drop-shadow-[0_0_12px_rgba(163,230,53,0.85)] tracking-wide"
+                data-aos="fade-down" data-aos-delay="200">
+                Step 1: Download Phantom
+            </h2>
+
+            <!-- Feature Grid -->
+            <div class="space-y-4 text-white text-base sm:text-lg font-medium">
+
+                <!-- Feature 1 -->
+                <div
+                    class="flex items-start gap-4 bg-white/5 rounded-xl border border-lime-400 px-4 py-3 shadow-md hover:shadow-lime-400/20 transition">
+                    <div class="text-lime-400 text-2xl leading-none animate-pulse">•</div>
+                    <p class="flex-1"><span class="font-semibold"></span> Go to phantom app</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div
+                    class="flex items-start gap-4 bg-white/5 rounded-xl border border-lime-400 px-4 py-3 shadow-md hover:shadow-lime-400/20 transition">
+                    <div class="text-lime-400 text-2xl leading-none animate-pulse">•</div>
+                    <p class="flex-1"><span class="font-semibold">Download the browser extension or mobile app
+                            (iOS/Android)</span></p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div
+                    class="flex items-start gap-4 bg-white/5 rounded-xl border border-lime-400 px-4 py-3 shadow-md hover:shadow-lime-400/20 transition">
+                    <div class="text-lime-400 text-2xl leading-none animate-pulse">•</div>
+                    <p class="flex-1"><span class="font-semibold">Create a wallet and save your secret phrase in a safe
+                            place</span></p>
+                </div>
+
+                <!-- Outro -->
+                <p class="text-center text-sm sm:text-base text-gray-300 mt-8 leading-relaxed font-medium"
+                    data-aos="fade-up" data-aos-delay="600">
+                    The Steps for your life changing<span class="text-lime-400 font-semibold"> movement</span>
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="relative bg-[#0e0e0e] py-16 px-4 sm:px-6 overflow-hidden" data-aos="fade-up"
+        data-aos-duration="1200">
+        <!-- Background Image with Blur -->
+        <div class="absolute inset-0 z-0">
+            <img src="why.png" alt="Background" class="w-full h-full object-cover opacity-80 blur-md" />
+            <div class="absolute inset-0 bg-gradient-to-b from-black/85 via-black/70 to-black/85"></div>
+        </div>
+
+        <!-- Foreground Content -->
+        <div
+            class="relative z-10 max-w-3xl mx-auto bg-black/30 backdrop-blur-md rounded-2xl px-6 py-10 shadow-xl hover:shadow-[0_0_50px_20px_rgba(163,230,53,0.7)] transition-all duration-500 group">
+
+            <!-- Section Title -->
+            <h2 class="text-center text-lime-400 text-2xl sm:text-3xl font-extrabold mb-6 drop-shadow-[0_0_12px_rgba(163,230,53,0.85)] tracking-wide"
+                data-aos="fade-down" data-aos-delay="200">
+                STEP 2: BUY SOL WITH CARD
+            </h2>
+
+            <!-- Feature Grid -->
+            <div class="space-y-4 text-white text-base sm:text-lg font-medium">
+
+                <!-- Feature 1 -->
+                <div
+                    class="flex items-start gap-4 bg-white/5 rounded-xl border border-lime-400 px-4 py-3 shadow-md hover:shadow-lime-400/20 transition">
+                    <div class="text-lime-400 text-2xl leading-none animate-pulse">•</div>
+                    <p class="flex-1"><span class="font-semibold"></span> Open Phantom Wallet</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div
+                    class="flex items-start gap-4 bg-white/5 rounded-xl border border-lime-400 px-4 py-3 shadow-md hover:shadow-lime-400/20 transition">
+                    <div class="text-lime-400 text-2xl leading-none animate-pulse">•</div>
+                    <p class="flex-1"><span class="font-semibold">Click “Buy”</span></p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div
+                    class="flex items-start gap-4 bg-white/5 rounded-xl border border-lime-400 px-4 py-3 shadow-md hover:shadow-lime-400/20 transition">
+                    <div class="text-lime-400 text-2xl leading-none animate-pulse">•</div>
+                    <p class="flex-1"><span class="font-semibold">Select a provider (e.g. MoonPay, Coinflow,
+                            Transak)</span></p>
+                </div>
+
+                <div
+                    class="flex items-start gap-4 bg-white/5 rounded-xl border border-lime-400 px-4 py-3 shadow-md hover:shadow-lime-400/20 transition">
+                    <div class="text-lime-400 text-2xl leading-none animate-pulse">•</div>
+                    <p class="flex-1"><span class="font-semibold">Enter the amount of SOL you want</span></p>
+                </div>
+
+                <div
+                    class="flex items-start gap-4 bg-white/5 rounded-xl border border-lime-400 px-4 py-3 shadow-md hover:shadow-lime-400/20 transition">
+                    <div class="text-lime-400 text-2xl leading-none animate-pulse">•</div>
+                    <p class="flex-1"><span class="font-semibold">Pay with your credit/debit card</span></p>
+                </div>
+
+                <!-- Outro -->
+                <p class="text-center text-sm sm:text-base text-gray-300 mt-8 leading-relaxed font-medium"
+                    data-aos="fade-up" data-aos-delay="600">
+                    This funds your wallet with SOL for swapping to <span
+                        class="text-lime-400 font-semibold">$PEPE0X</span>
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="relative bg-[#0e0e0e] py-16 px-4 sm:px-6 overflow-hidden" data-aos="fade-up"
+        data-aos-duration="1200">
+        <!-- Background Image with Blur -->
+        <div class="absolute inset-0 z-0">
+            <img src="banner-1.png" alt="Background" class="w-full h-full object-cover opacity-80 blur-md" />
+            <div class="absolute inset-0 bg-gradient-to-b from-black/85 via-black/70 to-black/85"></div>
+        </div>
+
+        <!-- Foreground Content -->
+        <div
+            class="relative z-10 max-w-3xl mx-auto bg-black/30 backdrop-blur-md rounded-2xl px-6 py-10 shadow-xl hover:shadow-[0_0_50px_20px_rgba(163,230,53,0.7)] transition-all duration-500 group">
+
+            <!-- Section Title -->
+            <h2 class="text-center text-lime-400 text-2xl sm:text-3xl font-extrabold mb-6 drop-shadow-[0_0_12px_rgba(163,230,53,0.85)] tracking-wide"
+                data-aos="fade-down" data-aos-delay="200">
+                STEP 3: SWAP SOL FOR $PEPE0X
+            </h2>
+
+            <!-- Feature Grid -->
+            <div class="space-y-4 text-white text-base sm:text-lg font-medium">
+
+                <!-- Feature 1 -->
+                <div
+                    class="flex items-start gap-4 bg-white/5 rounded-xl border border-lime-400 px-4 py-3 shadow-md hover:shadow-lime-400/20 transition">
+                    <div class="text-lime-400 text-2xl leading-none animate-pulse">•</div>
+                    <p class="flex-1"><span class="font-semibold"></span> Once your SOL arrives, go to the “Swap” tab
+                        in Phantom</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div
+                    class="flex items-start gap-4 bg-white/5 rounded-xl border border-lime-400 px-4 py-3 shadow-md hover:shadow-lime-400/20 transition">
+                    <div class="text-lime-400 text-2xl leading-none animate-pulse">•</div>
+                    <p class="flex-1"><span class="font-semibold">In “From”, choose SOL</span></p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div
+                    class="flex items-start gap-4 bg-white/5 rounded-xl border border-lime-400 px-4 py-3 shadow-md hover:shadow-lime-400/20 transition">
+                    <div class="text-lime-400 text-2xl leading-none animate-pulse">•</div>
+                    <p class="flex-1"><span class="font-semibold">In “To”, paste the token address</span></p>
+                </div>
+
+                <div
+                    class="flex items-start gap-4 bg-white/5 rounded-xl border border-lime-400 px-4 py-3 shadow-md hover:shadow-lime-400/20 transition">
+                    <div class="text-lime-400 text-2xl leading-none animate-pulse">•</div>
+                    <p class="flex-1"><span class="font-semibold">Click Review Order, then Approve</span></p>
+                </div>
+
+                <!-- Outro -->
+                <p class="text-center text-sm sm:text-base text-gray-300 mt-8 leading-relaxed font-medium"
+                    data-aos="fade-up" data-aos-delay="600">
+                    The Token Address: <span class="text-lime-400 font-semibold">BZb61Ad2PPogyY8GsMFjv8NF
+                        CXkTnjJFGAMvtnWUpump</span>
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="relative bg-[#0e0e0e] py-12 px-4 sm:px-6 overflow-hidden" data-aos="fade-up"
+        data-aos-duration="1200">
+        <!-- Blurred Background Layer -->
+        <div class="absolute inset-0 -z-10 overflow-hidden">
+            <img src="banner-1.png" alt="Community BG"
+                class="w-full h-full object-cover opacity-70 blur-md scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/70 to-black/90 mix-blend-overlay">
+            </div>
+        </div>
+
+        <!-- Main Container -->
+        <div
+            class="relative z-10 max-w-2xl mx-auto bg-black/25 backdrop-blur-xl rounded-3xl px-8 py-10 sm:py-12 shadow-xl ring-1 ring-lime-500/10 hover:shadow-[0_0_60px_25px_rgba(163,230,53,0.6)] transition-all duration-500 group">
+
+            <!-- Section Title -->
+            <h2 class="text-center text-lime-400 text-2xl sm:text-3xl font-extrabold mb-6 drop-shadow-[0_0_12px_rgba(163,230,53,0.85)] tracking-wide"
+                data-aos="fade-down" data-aos-delay="200">
+                Step 4: You’re Now a $PEPE0X Holder
+            </h2>
+
+            <!-- Glowing Divider -->
+            <div class="w-16 h-1 mx-auto bg-lime-400 rounded-full mb-6 sm:mb-8 shadow-[0_0_12px_rgba(163,230,53,0.8)]"
+                data-aos="zoom-in" data-aos-delay="300"></div>
+
+            <!-- Community Text -->
+            <p class="text-center text-base sm:text-lg text-gray-200 leading-relaxed font-medium tracking-wide px-2 sm:px-4"
+                data-aos="fade-up" data-aos-delay="500">
+                Congratulations! You've just purchased
+                <span class="text-lime-400 font-semibold">$PEPE0X</span> —
+                your emotional support token is secured. Welcome to the
+                <span class="italic text-stone-300">meltdown</span>.
+            </p>
+        </div>
+    </section>
+
+    <section id="paths" class="relative overflow-hidden py-14 sm:py-18 px-4 sm:px-6 md:px-8 mb-12">
+  <!-- Background Layer -->
+  <img src="why.png" alt="Background"
+    class="absolute inset-0 w-full h-full object-cover blur-sm brightness-50 scale-105 z-0" loading="lazy" />
+  <div class="absolute inset-0 bg-gradient-to-br from-black/80 via-black/70 to-black/90 z-0"></div>
+
+  <!-- Glass Card Container -->
+  <div
+    class="group relative z-10 w-full max-w-[92%] sm:max-w-4xl mx-auto text-center
+      bg-black/70 backdrop-blur-xl border border-lime-400/50 rounded-3xl shadow-xl
+      px-6 sm:px-10 md:px-14 py-10 sm:py-12 md:py-14
+      hover:shadow-[0_0_60px_25px_rgba(163,230,53,0.7)] hover:scale-[1.025] transition-all duration-500">
+
+    <!-- Section Title -->
+    <h2 class="text-center text-[1.25rem] xs:text-[1.4rem] sm:text-2xl md:text-3xl font-black text-lime-400 leading-snug tracking-wide drop-shadow-[0_0_20px_rgba(163,230,53,0.9)] mb-6"
+      data-aos="fade-left" data-aos-delay="200">
+      <span class="block text-white">Looking for the Phantom Wallet?</span>
+      <span class="block text-lime-400 text-[1.4rem] sm:text-[1.8rem] md:text-3xl mt-2">HERE WE GO!</span>
+    </h2>
+
+    <!-- Lime Divider -->
+    <div class="w-20 h-1 mx-auto bg-lime-400 rounded-full mb-8 shadow-[0_0_12px_rgba(163,230,53,0.9)]"
+      data-aos="zoom-in" data-aos-delay="300"></div>
+
+    <!-- Button Group -->
+    <div id="phantom" class="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6"
+      data-aos="fade-up" data-aos-delay="400">
+      <a href="https://phantom.app" target="_blank" rel="noopener noreferrer"
+        class="neon-btn glow-hover bg-[#111111] text-lime-400 px-5 sm:px-6 py-2.5 sm:py-3 text-sm xs:text-base sm:text-lg font-bold rounded-full hover:bg-lime-400 hover:text-black transition">
+        PHANTOM APP
+      </a>
+    </div>
+  </div>
+</section>
+
+
+    <div class="text-center mb-12" data-aos="fade-up" data-aos-delay="300">
+        <a href="index.html"
+            class="neon-btn glow-hover bg-[#111111] text-lime-400 px-5 sm:px-6 py-2.5 sm:py-3 rounded-full font-semibold text-sm xs:text-base sm:text-lg hover:bg-lime-400 hover:text-black transition">
+            ⬆️ BACK TO HOME
+        </a>
+    </div>
+
+    <!-- Normal Footer -->
+    <footer class="bg-black text-white text-center py-10 px-6" data-aos="fade-up" data-aos-duration="1200">
+        <div class="max-w-4xl mx-auto space-y-3">
+            <p class="text-sm">&copy; 2025 PEPE ORSINI — The Grey Pope.</p>
+            <p class="text-xs text-gray-400">Crafted with purpose. Powered by Solana.</p>
+        </div>
+    </footer>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,     // Animation duration in ms
+            offset: 100,       // Trigger offset from bottom
+            once: true         // Animate only once
+        });
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PEPE ORSINI - The Grey Pope</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .neon-btn {
+      box-shadow: 0 0 15px #ffffff44;
+    }
+
+    .glow-hover:hover {
+      box-shadow: 0 0 25px #bbf7d0;
+    }
+  </style>
+  <style>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+      /* Adjust if you have a fixed header */
+    }
+  </style>
+
+  <style>
+    /* Scrollbar base styling */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+
+    /* Track background */
+    ::-webkit-scrollbar-track {
+      background: #0a0a0a;
+      /* dark background */
+    }
+
+    /* Thumb (scroll handle) styling */
+    ::-webkit-scrollbar-thumb {
+      background-color: #a3e635;
+      /* Tailwind lime-400 */
+      border-radius: 9999px;
+      border: 2px solid #0a0a0a;
+      /* space around thumb */
+    }
+
+    /* Thumb hover effect */
+    ::-webkit-scrollbar-thumb:hover {
+      background-color: #bef264;
+      /* slightly lighter lime */
+    }
+
+    /* Firefox support */
+    * {
+      scrollbar-color: #a3e635 #0a0a0a;
+      scrollbar-width: thin;
+    }
+  </style>
+
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="about.png">
+
+</head>
+
+<body class="bg-black text-white font-sans">
+
+
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-black/50 backdrop-blur-sm shadow-md transition-all duration-300">
+    <div class="w-full px-4 py-2 flex flex-wrap lg:flex-nowrap items-center justify-between gap-y-2">
+
+      <!-- Logo Section -->
+      <a href="index.html" class="flex items-center justify-start flex-shrink-0 space-x-3">
+        <img src="logo.png" alt="PEPE ORSINI Logo" class="logo-img h-10 w-auto" />
+        <h1 class="text-lg font-extrabold select-none">PEPE ORSINI</h1>
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" aria-label="Toggle Menu"
+        class="min-[800px]:hidden ml-auto flex flex-col justify-center items-center w-10 h-10 space-y-1.5 focus:outline-none">
+        <span class="block w-7 h-0.5 bg-lime-400 rounded"></span>
+        <span class="block w-7 h-0.5 bg-lime-400 rounded"></span>
+        <span class="block w-7 h-0.5 bg-lime-400 rounded"></span>
+      </button>
+
+      <!-- Main Navigation for Desktop -->
+      <nav
+        class="hidden min-[800px]:flex flex-wrap gap-3 text-base font-semibold text-lime-400 text-center lg:ml-[-10rem]">
+
+        <a href="index.html"
+          class="bg-[#111111] neon-btn rounded-full text-lime-400 font-semibold hover:bg-lime-400 hover:text-black transition glow-hover px-4 py-2 whitespace-nowrap">HOME</a>
+        <!-- <a href="#" class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">LORE</a> -->
+        <a href="#"
+          class="bg-[#111111] neon-btn rounded-full text-lime-400 font-semibold hover:bg-lime-400 hover:text-black transition glow-hover px-4 py-2 whitespace-nowrap">CHART</a>
+        <a href="#requirements"
+          class="bg-[#111111] neon-btn rounded-full text-lime-400 font-semibold hover:bg-lime-400 hover:text-black transition glow-hover px-4 py-2 whitespace-nowrap">REQUIREMENTS</a>
+        <a href="#paths"
+          class="bg-[#111111] neon-btn rounded-full text-lime-400 font-semibold hover:bg-lime-400 hover:text-black transition glow-hover px-4 py-2 whitespace-nowrap">PATHS</a>
+        <a href="giveaway.html"
+          class="bg-[#111111] neon-btn rounded-full text-lime-400 font-semibold hover:bg-lime-400 hover:text-black transition glow-hover px-4 py-2 whitespace-nowrap">GIVEAWAY</a>
+      </nav>
+
+      <!-- Social Icons for Desktop -->
+      <div class="hidden md:flex space-x-3 items-center justify-end">
+        <!-- Twitter -->
+        <a href="https://x.com/pepe0x_coin?s=21" target="_blank"
+          class="group p-2 bg-transparent transition duration-300 ease-in-out">
+          <img src="https://img.icons8.com/?size=100&id=jlpBF1fJe9fs&format=png&color=A3E635" alt="Twitter"
+            class="h-6 w-6 transition duration-300 group-hover:invert group-hover:brightness-0" />
+        </a>
+
+        <!-- Telegram -->
+        <a href="https://t.me/+Qb_G-nojEA45NGM8" target="_blank"
+          class="group p-2 bg-transparent transition duration-300 ease-in-out">
+          <img src="https://img.icons8.com/?size=100&id=1yuVUgeXnMh3&format=png&color=A3E635" alt="Telegram"
+            class="h-6 w-6 transition duration-300 group-hover:invert group-hover:brightness-0" />
+        </a>
+
+        <!-- Medium -->
+        <a href="https://medium.com/@pepe0x_official" target="_blank"
+          class="group p-2 bg-transparent transition duration-300 ease-in-out">
+          <img src="https://img.icons8.com/?size=100&id=sSucvuVO2SSZ&format=png&color=A3E635" alt="Medium"
+            class="h-6 w-6 transition duration-300 group-hover:invert group-hover:brightness-0" />
+        </a>
+      </div>
+    </div>
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu-dropdown"
+      class="lg:hidden max-h-0 overflow-hidden opacity-0 transition-all duration-[1200ms] ease-in-out bg-[#111111] border-t border-gray-800 px-4 py-0 space-y-6">
+
+      <nav class="flex flex-col space-y-3 font-semibold text-lime-400">
+        <a href="index.html" class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">HOME</a>
+        <!-- <a href="#" class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">LORE</a> -->
+        <a href="#" class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">CHART</a>
+        <a href="#requirements"
+          class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">REQUIREMENTS</a>
+        <a href="#paths" class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">PATHS</a>
+        <a href="giveaway.html"
+          class="hover:bg-lime-400 hover:text-black px-4 py-2 rounded-full transition">GIVEAWAY</a>
+      </nav>
+
+      <!-- Mobile Social Icons -->
+
+      <div class="flex space-x-4 pt-4">
+        <a href="https://x.com/pepe0x_coin?s=21" target="_blank"
+          class="group p-2 bg-transparent transition duration-300 ease-in-out">
+          <img src="https://img.icons8.com/?size=100&id=jlpBF1fJe9fs&format=png&color=A3E635" alt="Twitter"
+            class="h-5 w-5 transition duration-300 group-hover:invert group-hover:brightness-0" />
+        </a>
+        <a href="https://t.me/+Qb_G-nojEA45NGM8" target="_blank"
+          class="group p-2 bg-transparent transition duration-300 ease-in-out">
+          <img src="https://img.icons8.com/?size=100&id=1yuVUgeXnMh3&format=png&color=A3E635" alt="Telegram"
+            class="h-5 w-5 transition duration-300 group-hover:invert group-hover:brightness-0" />
+        </a>
+        <a href="https://medium.com/@pepe0x_official" target="_blank"
+          class="group p-2 bg-transparent transition duration-300 ease-in-out">
+          <img src="https://img.icons8.com/?size=100&id=sSucvuVO2SSZ&format=png&color=A3E635" alt="Medium"
+            class="h-5 w-5 transition duration-300 group-hover:invert group-hover:brightness-0" />
+        </a>
+      </div>
+    </div>
+
+  </header>
+
+  <style>
+    @media (min-width: 800px) {
+      header .logo-img {
+        height: 2.1rem !important;
+      }
+
+      header h1 {
+        font-size: 1.2rem !important;
+      }
+
+      header nav a {
+        padding: 0.3rem 0.2rem !important;
+        font-size: 0.95rem !important;
+      }
+
+      header .social-icon img {
+        height: 1.1rem !important;
+        width: 1.1rem !important;
+      }
+
+      header .social-icon {
+        padding: 0.3rem !important;
+      }
+    }
+  </style>
+
+  <style>
+    @media (min-width: 1250px) {
+      header .logo-img {
+        height: 2.9rem !important;
+        /* Slightly larger logo */
+      }
+
+      header h1 {
+        font-size: 1.4rem !important;
+        /* Bigger logo text */
+      }
+
+      header nav a {
+        font-size: 1.35rem !important;
+        /* Bigger nav button text */
+        padding: 0.7rem 0.3rem !important;
+        /* More padding */
+      }
+
+      header .social-icon img {
+        height: 1.28rem !important;
+        /* Bigger icons */
+        width: 1.28rem !important;
+      }
+
+      header .social-icon {
+        padding: 0.6rem !important;
+        /* Slightly larger icon padding */
+      }
+    }
+  </style>
+
+  <style>
+    /* Smaller fixed heading font between 800px and 1023px */
+    @media (min-width: 800px) and (max-width: 1023px) {
+      h2.responsive-heading {
+        font-size: 2.25rem;
+        /* ~36px */
+        line-height: 1.1;
+      }
+
+      p.responsive-text {
+        font-size: 1rem;
+        /* 16px */
+        line-height: 1.5;
+      }
+    }
+
+    /* For 1024px and above, use viewport widths for smooth scaling */
+    @media (min-width: 1024px) {
+      h2.responsive-heading {
+        font-size: clamp(3rem, 4vw, 4rem);
+        /* scales between 48px to 64px */
+        line-height: 1.1;
+      }
+
+      p.responsive-text {
+        font-size: clamp(1.125rem, 1.8vw, 1.5rem);
+        /* 18px to 24px */
+        line-height: 1.6;
+      }
+    }
+  </style>
+
+  <style>
+    /* Small devices buttons (under 640px) - original design */
+    @media (max-width: 639px) {
+      .btn-responsive {
+        font-size: 3.2vw;
+        padding: 0.5rem 1rem;
+      }
+    }
+
+    /* Medium devices (640px to 1023px) - keep same as small for consistency */
+    @media (min-width: 640px) and (max-width: 1023px) {
+      .btn-responsive {
+        font-size: 0.875rem;
+        /* 14px */
+        padding: 0.5rem 1rem;
+      }
+    }
+
+    /* Large devices 1024px and above - new responsive scaling */
+    @media (min-width: 1024px) {
+      .btn-responsive {
+        font-size: clamp(1rem, 1.5vw, 1.125rem);
+        /* 16px to 18px */
+        padding: clamp(0.5rem, 1vw, 0.75rem) clamp(1rem, 2vw, 1.5rem);
+      }
+    }
+  </style>
+
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const dropdown = document.getElementById('mobile-menu-dropdown');
+
+    let isOpen = false;
+
+    btn.addEventListener('click', () => {
+      isOpen = !isOpen;
+
+      if (isOpen) {
+        dropdown.classList.remove('max-h-0', 'opacity-0', 'py-0');
+        dropdown.classList.add('max-h-[500px]', 'opacity-100', 'py-4');
+      } else {
+        dropdown.classList.remove('max-h-[500px]', 'opacity-100', 'py-4');
+        dropdown.classList.add('max-h-0', 'opacity-0', 'py-0');
+      }
+    });
+  </script>
+
+
+  <!-- Hero Section: Enhanced and Professional -->
+  <section
+    class="relative min-h-[50vh] flex items-center justify-center text-center px-4 xs:px-6 sm:px-10 md:px-16 overflow-hidden pt-24">
+
+    <!-- Background Image Layer -->
+    <div class="absolute inset-0 -z-10">
+      <img src="banner-1.png" alt="Background" class="w-full h-full object-cover blur-sm brightness-[0.5]" />
+      <div class="absolute inset-0 bg-black/40"></div> <!-- Optional extra overlay for better contrast -->
+    </div>
+
+    <!-- Content Container -->
+    <div class="group relative z-10 bg-black/50 backdrop-blur-md px-4 xs:px-6 sm:px-10 py-8 xs:py-10 sm:py-12 rounded-2xl max-w-4xl w-full mx-auto
+           transition-all duration-500 hover:shadow-[0_0_40px_15px_rgba(163,230,53,0.7)] 
+           hover:scale-[1.02] hover:-translate-y-1 shadow-xl shadow-black/60">
+
+      <h2
+        class="text-[1.3rem] xs:text-[1.5rem] sm:text-4xl md:text-[3rem] lg:text-[3.5rem] font-extrabold leading-tight tracking-tight text-lime-400 drop-shadow-[0_0_12px_rgba(163,230,53,0.8)] select-none"
+        data-aos="fade-left" data-aos-delay="300">
+        THE GREY POPE'S TRAILS
+      </h2>
+
+      <p class="text-sm xs:text-base sm:text-xl md:text-2xl lg:text-3xl text-white mt-4 xs:mt-5 leading-relaxed"
+        data-aos="fade-left" data-aos-delay="450">
+        🪙 <strong class="text-lime-400">$600,000</strong> $PEPE0X <span class="font-bold">Giveaway</span> 500 Winners
+
+      </p>
+
+    </div>
+  </section>
+
+
+
+
+  <!-- PATHS SECTION -->
+  <section class="relative py-20 bg-cover bg-center" style="background-image: url('tokenomics.png');">
+    <!-- Dark overlay -->
+    <div class="absolute inset-0 bg-black/75"></div>
+
+    <!-- Grid Container -->
+    <div class="relative max-w-6xl mx-auto grid md:grid-row gap-10 px-4 sm:px-6 lg:px-10 z-10">
+
+      <!-- Tier 1 -->
+      <div class="group bg-black/80 p-6 sm:p-7 lg:p-8 rounded-3xl backdrop-blur-md
+                border-2 border-lime-500/80
+                shadow-2xl shadow-lime-600/50 transition-all duration-500
+                hover:shadow-[0_0_55px_25px_rgba(163,230,53,0.85)]
+                hover:-translate-y-1 hover:scale-[1.04]
+                flex flex-col h-full">
+
+        <h2 class="text-[0.88rem] sm:text-[1.05rem] md:text-base font-extrabold text-lime-400 text-center mb-4 leading-tight tracking-wide
+                 drop-shadow-[0_0_20px_rgba(163,230,53,0.95)] select-none" data-aos="fade-up" data-aos-delay="200">
+          TIER 1: THE COMMON PATH
+        </h2>
+
+        <table class="w-full text-white font-medium text-[0.84rem] sm:text-[1rem] md:text-[1.05rem] mb-8 leading-snug"
+          data-aos="fade-up" data-aos-delay="400">
+          <tbody>
+            <tr class="border-b border-lime-600/40">
+              <td class="py-3">Entry</td>
+              <td class="text-right py-3">$25+</td>
+            </tr>
+            <tr class="border-b border-lime-600/40">
+              <td class="py-3">Winners</td>
+              <td class="text-right py-3">300</td>
+            </tr>
+            <tr class="border-b border-lime-600/40">
+              <td class="py-3">Prize per Winner</td>
+              <td class="text-right py-3">$500</td>
+            </tr>
+            <tr>
+              <td class="py-3">Total Rewards</td>
+              <td class="text-right py-3">$100,000</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="text-lime-400 text-[0.84rem] sm:text-[1rem] font-semibold mt-auto tracking-wide leading-relaxed"
+          data-aos="fade-up" data-aos-delay="900">
+          For those with vision...
+        </p>
+      </div>
+
+      <!-- Tier 2 -->
+      <div class="group bg-black/80 p-6 sm:p-7 lg:p-8 rounded-3xl backdrop-blur-md
+                border-2 border-lime-500/80
+                shadow-2xl shadow-lime-600/50 transition-all duration-500
+                hover:shadow-[0_0_55px_25px_rgba(163,230,53,0.85)]
+                hover:-translate-y-1 hover:scale-[1.04]
+                flex flex-col h-full">
+
+        <h2 class="text-[0.88rem] sm:text-[1.05rem] md:text-base font-extrabold text-lime-400 text-center mb-4 leading-tight tracking-wide
+                 drop-shadow-[0_0_20px_rgba(163,230,53,0.95)] select-none" data-aos="fade-up" data-aos-delay="200">
+          TIER 2: THE ELITE PATH
+        </h2>
+
+        <table class="w-full text-white font-medium text-[0.84rem] sm:text-[1rem] md:text-[1.05rem] mb-8 leading-snug"
+          data-aos="fade-up" data-aos-delay="400">
+          <tbody>
+            <tr class="border-b border-lime-600/40">
+              <td class="py-3">Entry</td>
+              <td class="text-right py-3">$50+</td>
+            </tr>
+            <tr class="border-b border-lime-600/40">
+              <td class="py-3">Winners</td>
+              <td class="text-right py-3">150</td>
+            </tr>
+            <tr class="border-b border-lime-600/40">
+              <td class="py-3">Prize per Winner</td>
+              <td class="text-right py-3">$1000</td>
+            </tr>
+            <tr>
+              <td class="py-3">Total Rewards</td>
+              <td class="text-right py-3">$500,000</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="text-lime-400 text-[0.84rem] sm:text-[1rem] font-semibold mt-auto tracking-wide leading-relaxed"
+          data-aos="fade-up" data-aos-delay="900">
+          For the few who understand...
+        </p>
+      </div>
+
+      <!-- Tier 3 -->
+      <div class="group bg-black/80 p-6 sm:p-7 lg:p-8 rounded-3xl backdrop-blur-md
+                border-2 border-lime-500/80
+                shadow-2xl shadow-lime-600/50 transition-all duration-500
+                hover:shadow-[0_0_55px_25px_rgba(163,230,53,0.85)]
+                hover:-translate-y-1 hover:scale-[1.04]
+                flex flex-col h-full">
+
+        <h2 class="text-[0.88rem] sm:text-[1.05rem] md:text-base font-extrabold text-lime-400 text-center mb-4 leading-tight tracking-wide
+                 drop-shadow-[0_0_20px_rgba(163,230,53,0.95)] select-none" data-aos="fade-up" data-aos-delay="200">
+          TIER 3: THE PREMIUM PATH
+        </h2>
+
+        <table class="w-full text-white font-medium text-[0.84rem] sm:text-[1rem] md:text-[1.05rem] mb-8 leading-snug"
+          data-aos="fade-up" data-aos-delay="400">
+          <tbody>
+            <tr class="border-b border-lime-600/40">
+              <td class="py-3">Entry</td>
+              <td class="text-right py-3">$100+</td>
+            </tr>
+            <tr class="border-b border-lime-600/40">
+              <td class="py-3">Winners</td>
+              <td class="text-right py-3">50</td>
+            </tr>
+            <tr class="border-b border-lime-600/40">
+              <td class="py-3">Prize per Winner</td>
+              <td class="text-right py-3">$6000</td>
+            </tr>
+            <tr>
+              <td class="py-3">Total Rewards</td>
+              <td class="text-right py-3">$500,000</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="text-lime-400 text-[0.84rem] sm:text-[1rem] font-semibold mt-auto tracking-wide leading-relaxed"
+          data-aos="fade-up" data-aos-delay="900">
+          For the Professionals...
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- HOW TO ENTER -->
+  <section class="relative py-16 sm:py-20 overflow-hidden">
+    <!-- Background Image -->
+    <img src="why.png" alt="Background" class="absolute inset-0 w-full h-full object-cover blur-sm brightness-50 z-0"
+      loading="lazy" />
+    <div class="absolute inset-0 bg-black/75 z-0"></div>
+
+    <!-- Content Card with Hover Glow Effect and Border -->
+    <div class="group relative z-10 max-w-xl mx-3 sm:mx-auto px-3 sm:px-6 md:px-8 py-8 sm:py-10 md:py-12
+      bg-black/90 rounded-2xl sm:rounded-3xl border-2 sm:border-4 border-lime-400/80
+      shadow-xl sm:shadow-2xl shadow-lime-600/70 backdrop-blur-lg
+      transition-all duration-500
+      hover:shadow-[0_0_40px_12px_rgba(163,230,53,0.7)]
+      hover:scale-[1.03] hover:-translate-y-1">
+
+      <!-- Heading -->
+      <h2 class="text-lg min-[360px]:text-xl sm:text-2xl md:text-3xl font-extrabold text-lime-400 leading-tight tracking-wide
+        drop-shadow-[0_0_20px_rgba(163,230,53,0.95)] mb-4 sm:mb-5 select-none text-center" data-aos="fade-up"
+        data-aos-delay="200">
+        HOW TO ENTER
+      </h2>
+
+      <!-- Entry Steps -->
+      <div
+        class="space-y-5 sm:space-y-6 text-xs min-[360px]:text-sm sm:text-base md:text-lg text-white font-medium leading-relaxed"
+        data-aos="fade-up" data-aos-delay="400">
+
+        <p class="flex items-start gap-3 sm:gap-4" data-aos="fade-up" data-aos-delay="300">
+          <span class="text-lime-400 text-2xl leading-none select-none">•</span>
+          <span><strong>Buy and hold at least $25+ worth of</strong> $PEPE0X</span>
+        </p>
+
+        <p class="flex items-start gap-3 sm:gap-4" data-aos="fade-up" data-aos-delay="450">
+          <span class="text-lime-400 text-2xl leading-none select-none">•</span>
+          <span><strong>Follow</strong> @pepe0x on X</span>
+        </p>
+
+        <p class="flex items-start gap-3 sm:gap-4" data-aos="fade-up" data-aos-delay="600">
+          <span class="text-lime-400 text-2xl leading-none select-none">•</span>
+          <span><strong>Retweet & tag 3 friends</strong> on the pinned tweet</span>
+        </p>
+
+        <p class="flex items-start gap-3 sm:gap-4" data-aos="fade-up" data-aos-delay="600">
+          <span class="text-lime-400 text-2xl leading-none select-none">•</span>
+          <span><strong>Join our</strong> Telegram community</span>
+        </p>
+
+        <p class="flex items-start gap-3 sm:gap-4" data-aos="fade-up" data-aos-delay="600">
+          <span class="text-lime-400 text-2xl leading-none select-none">•</span>
+          <span><strong>Complete the Gleam form</strong> to confirm your entry</span>
+        </p>
+      </div><br>
+      <p class="text-lime-400 text-[0.84rem] sm:text-[1rem] font-semibold mt-auto tracking-wide leading-relaxed"
+        data-aos="fade-up" data-aos-delay="900">
+        You must hold your tokens until the end of the competition in December to qualify.
+        A final snapshot will be taken to verify eligibility before prize distribution.
+      </p>
+    </div>
+  </section>
+
+  <section id="requirements" class="relative py-16 sm:py-20 overflow-hidden">
+    <!-- Background Image -->
+    <img src="why.png" alt="Background" class="absolute inset-0 w-full h-full object-cover blur-sm brightness-50 z-0"
+      loading="lazy" />
+    <div class="absolute inset-0 bg-black/75 z-0"></div>
+
+    <!-- Content Card with Hover Glow Effect and Border -->
+    <div class="group relative z-10 max-w-xl mx-3 sm:mx-auto px-3 sm:px-6 md:px-8 py-8 sm:py-10 md:py-12
+      bg-black/90 rounded-2xl sm:rounded-3xl border-2 sm:border-4 border-lime-400/80
+      shadow-xl sm:shadow-2xl shadow-lime-600/70 backdrop-blur-lg
+      transition-all duration-500
+      hover:shadow-[0_0_40px_12px_rgba(163,230,53,0.7)]
+      hover:scale-[1.03] hover:-translate-y-1">
+
+      <!-- Heading -->
+      <h2 class="text-lg min-[360px]:text-xl sm:text-2xl md:text-3xl font-extrabold text-lime-400 leading-tight tracking-wide
+        drop-shadow-[0_0_20px_rgba(163,230,53,0.95)] mb-4 sm:mb-5 select-none text-center" data-aos="fade-up"
+        data-aos-delay="200">
+        REQUIREMENTS FOR ENTRY
+      </h2>
+
+      <!-- Entry Steps -->
+      <div
+        class="space-y-5 sm:space-y-6 text-xs min-[360px]:text-sm sm:text-base md:text-lg text-white font-medium leading-relaxed"
+        data-aos="fade-up" data-aos-delay="400">
+
+        <p class="flex items-start gap-3 sm:gap-4" data-aos="fade-up" data-aos-delay="300">
+          <span class="text-lime-400 text-2xl leading-none select-none">•</span>
+          <span><strong>Minimum contribution: </strong>$25 or $100</span>
+        </p>
+
+        <p class="flex items-start gap-3 sm:gap-4" data-aos="fade-up" data-aos-delay="450">
+          <span class="text-lime-400 text-2xl leading-none select-none">•</span>
+          <span>Complete all required tasks</span>
+        </p>
+
+        <p class="flex items-start gap-3 sm:gap-4" data-aos="fade-up" data-aos-delay="600">
+          <span class="text-lime-400 text-2xl leading-none select-none">•</span>
+          <span>Valid Solana wallet &amp; contact info</span>
+        </p>
+
+        <p class="flex items-start gap-3 sm:gap-4" data-aos="fade-up" data-aos-delay="600">
+          <span class="text-lime-400 text-2xl leading-none select-none">•</span>
+          <span>No bots, no shortcuts</span>
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- <section class="relative py-16 sm:py-20 md:py-24 lg:py-28 overflow-hidden">
+
+  <img src="tokenomics.png" alt="Background"
+    class="absolute inset-0 w-full h-full object-cover blur-sm brightness-50 z-0" loading="lazy" />
+  <div class="absolute inset-0 bg-black/75 z-0"></div>
+
+
+  <div
+    class="group relative z-10 w-full max-w-[92%] sm:max-w-xl md:max-w-2xl lg:max-w-3xl mx-auto px-4 sm:px-6 md:px-8 py-8 sm:py-10 md:py-12 lg:py-16
+    bg-black/90 rounded-3xl border-4 border-lime-400/80
+    shadow-2xl shadow-lime-600/70 backdrop-blur-lg
+    transition-all duration-500
+    hover:shadow-[0_0_50px_20px_rgba(163,230,53,0.8)]
+    hover:scale-[1.03] hover:-translate-y-1">
+
+    <h2
+      class="text-[1.1rem] min-[360px]:text-[1.2rem] sm:text-2xl md:text-3xl lg:text-4xl font-extrabold text-lime-400 text-center
+      leading-tight tracking-wide drop-shadow-[0_0_20px_rgba(163,230,53,0.95)] mb-5 select-none"
+      data-aos="fade-up" data-aos-delay="200">
+      Requirements for Entry
+    </h2>
+
+    <div
+      class="space-y-5 text-[0.82rem] min-[360px]:text-[0.9rem] sm:text-base md:text-[1.07rem] lg:text-lg
+      text-white font-medium leading-relaxed" data-aos="fade-up" data-aos-delay="400">
+
+      <p class="flex items-start gap-3 sm:gap-4" data-aos="fade-up" data-aos-delay="300">
+        <span class="text-lime-400 text-xl sm:text-2xl">✅</span>
+        <span>Minimum contribution: <strong>$25 or $100</strong></span>
+      </p>
+      <p class="flex items-start gap-3 sm:gap-4" data-aos="fade-up" data-aos-delay="450">
+        <span class="text-lime-400 text-xl sm:text-2xl">✅</span>
+        <span>Complete all required tasks</span>
+      </p>
+      <p class="flex items-start gap-3 sm:gap-4" data-aos="fade-up" data-aos-delay="600">
+        <span class="text-lime-400 text-xl sm:text-2xl">✅</span>
+        <span>Valid Solana wallet &amp; contact info</span>
+      </p>
+      <p class="flex items-start gap-3 sm:gap-4" data-aos="fade-up" data-aos-delay="750">
+        <span class="text-lime-400 text-xl sm:text-2xl">✅</span>
+        <span>No bots, no shortcuts</span>
+      </p>
+    </div>
+  </div>
+</section> -->
+
+
+
+
+  <!-- SAFETY NOTICE -->
+  <section class="relative py-16 sm:py-20 overflow-hidden mb-16">
+    <!-- Background Image -->
+    <img src="about.png" alt="Background" class="absolute inset-0 w-full h-full object-cover blur-sm brightness-50 z-0"
+      loading="lazy" />
+    <div class="absolute inset-0 bg-black/75 z-0"></div>
+
+    <!-- Foreground Card -->
+    <div class="group relative z-10 w-full max-w-[92%] sm:max-w-xl mx-auto px-4 sm:px-8 py-10 sm:py-12
+              bg-black/90 rounded-3xl border-4 border-lime-400/80
+              shadow-2xl shadow-lime-600/70 backdrop-blur-lg
+              transition-all duration-500
+              hover:shadow-[0_0_50px_20px_rgba(163,230,53,0.8)]
+              hover:scale-[1.04] hover:-translate-y-1">
+
+      <h2 class="text-[1.28rem] xs:text-[1.4rem] sm:text-3xl font-extrabold text-lime-400 leading-tight tracking-wide
+               drop-shadow-[0_0_20px_rgba(163,230,53,0.95)] mb-6 text-center select-none" data-aos="fade-up"
+        data-aos-delay="200">
+        SAFETY NOTICE
+      </h2>
+
+      <ul
+        class="list-disc list-inside space-y-5 xs:space-y-6 text-sm xs:text-[0.96rem] sm:text-base md:text-lg text-white font-medium leading-relaxed max-w-lg mx-auto"
+        data-aos="fade-up" data-aos-delay="400">
+        <p data-aos="fade-up" data-aos-delay="300">🔒 We will never DM you for private information</p>
+        <p data-aos="fade-up" data-aos-delay="450">🔒 Never share your seed phrase or private key</p>
+        <p data-aos="fade-up" data-aos-delay="600">🔒 Always verify links through <strong>Pepe0x.com</strong></p>
+      </ul>
+
+    </div>
+  </section>
+
+
+
+  <!-- CTA SECTION -->
+  <section id="paths" class="relative overflow-hidden py-16 sm:py-20 px-4 sm:px-6 md:px-8 mb-12">
+    <!-- Background Image + Overlay -->
+    <img src="why.png" alt="Background" class="absolute inset-0 w-full h-full object-cover blur-sm brightness-50 z-0"
+      loading="lazy" />
+    <div class="absolute inset-0 bg-black/70 z-0"></div>
+
+    <!-- Responsive Content Card -->
+    <div class="group relative z-10 w-full max-w-[92%] sm:max-w-4xl mx-auto text-center
+              bg-black/95 border-4 border-lime-400/80 rounded-3xl px-4 sm:px-6 md:px-10 py-10 sm:py-12 md:py-14
+              shadow-2xl shadow-lime-600/70 backdrop-blur-md
+              transition-all duration-500
+              hover:shadow-[0_0_50px_20px_rgba(163,230,53,0.85)]
+              hover:scale-[1.03] hover:-translate-y-1">
+
+      <h2
+        class="text-center text-[1.2rem] xs:text-[1.35rem] sm:text-2xl md:text-3xl font-extrabold text-lime-400 leading-snug mb-6 select-none tracking-wide drop-shadow-[0_0_18px_rgba(163,230,53,0.8)]"
+        data-aos="fade-left" data-aos-delay="200">
+        🧬 <span class="text-white">Ready to Ascend?</span>
+        <span class="text-lime-400 block sm:inline">Two paths! Twenty winners!</span>
+        <span class="text-white block sm:inline">One coin born from shadow</span>
+      </h2>
+
+      <div class="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6" data-aos="fade-up"
+        data-aos-delay="300">
+        <a href="#common"
+          class="neon-btn glow-hover bg-[#111111] text-lime-400 px-5 sm:px-6 py-2.5 sm:py-3 text-sm xs:text-base sm:text-lg font-bold rounded-full hover:bg-lime-400 hover:text-black transition">
+          Walk the Common Path
+        </a>
+        <a href="#elite"
+          class="neon-btn glow-hover bg-[#111111] text-lime-400 px-5 sm:px-6 py-2.5 sm:py-3 text-sm xs:text-base sm:text-lg font-bold rounded-full hover:bg-lime-400 hover:text-black transition">
+          Join the Elite
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="text-center mb-12" data-aos="fade-up" data-aos-delay="300">
+    <a href="index.html"
+      class="neon-btn glow-hover bg-[#111111] text-lime-400 px-5 sm:px-6 py-2.5 sm:py-3 rounded-full font-semibold text-sm xs:text-base sm:text-lg hover:bg-lime-400 hover:text-black transition">
+      ⬆️ BACK TO HOME
+    </a>
+  </div>
+
+  <!-- Normal Footer -->
+  <footer class="bg-black text-white text-center py-10 px-6" data-aos="fade-up" data-aos-duration="1200">
+    <div class="max-w-4xl mx-auto space-y-3">
+      <p class="text-sm">&copy; 2025 PEPE ORSINI — The Grey Pope.</p>
+      <p class="text-xs text-gray-400">Crafted with purpose. Powered by Solana.</p>
+    </div>
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,     // Animation duration in ms
+      offset: 100,       // Trigger offset from bottom
+      once: true         // Animate only once
+    });
+  </script>
+
+
+</body>
+
+</html>
